@@ -23,6 +23,23 @@ pale marble and the black-and-white coat, so the story reads
 instantly even as a thumbnail, with clean negative space keeping
 the square 1024×1024 composition uncluttered.
 
+## Why the joke lands
+
+The denial is contradicted by geometry. Everything in the frame
+forms one diagonal chain of evidence — cobalt-blue mug, brown
+spill streak, dotted coffee paw prints, raised wet paw — and
+every link points back at the tuxedo cat in the middle. The cat
+is the only element pointing the other way: head snapped aside,
+eyes sliding sideways in a theatrical "wasn't me" glare, while
+the coffee-soaked paw stays up like it forgot to put the weapon
+down. Shot straight down on pale marble, the tabletop becomes a
+blank evidence board with no depth or clutter to decode, so the
+crime scene reads in a single glance and survives thumbnail
+size: blue mug for the eye to land on, brown trail for it to
+follow, innocent face for it to finish on. The humour is the
+gap between those two directions — paw toward the mug, gaze
+away from it — and no caption is needed to close it.
+
 ## How it runs
 
 `main.py` (standard library only) copies the bundled `picture.jpg`
